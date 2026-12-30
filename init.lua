@@ -98,6 +98,7 @@ do
   vim.g.mapleader = ' '
   vim.g.maplocalleader = ' '
 
+  vim.opt.termguicolors = true
   -- Set to true if you have a Nerd Font installed and selected in the terminal
   vim.g.have_nerd_font = false
 
@@ -231,10 +232,10 @@ do
   --  See `:help wincmd` for a list of all window commands
   vim.keymap.set('n', '<C-h>', '<C-w><C-h>', { desc = 'Move focus to the left window' })
   vim.keymap.set('n', '<C-l>', '<C-w><C-l>', { desc = 'Move focus to the right window' })
-  vim.keymap.set({'n', 't'}, '<C-j>', '<C-w><C-j>', { desc = 'Move focus to the lower window' })
-  vim.keymap.set({'n', 't'}, '<C-k>', '<C-w><C-k>', { desc = 'Move focus to the upper window' })
+  vim.keymap.set({ 'n', 't' }, '<C-j>', '<C-w><C-j>', { desc = 'Move focus to the lower window' })
+  vim.keymap.set({ 'n', 't' }, '<C-k>', '<C-w><C-k>', { desc = 'Move focus to the upper window' })
 
-  vim.keymap.set({'n','i'}, '<C-s>', '<Cmd>w<CR>', { desc = 'Save buffer' })
+  vim.keymap.set({ 'n', 'i' }, '<C-s>', '<Cmd>w<CR>', { desc = 'Save buffer' })
   vim.keymap.set('n', '<leader>wa', '<Cmd>wa<CR>', { desc = '[W]rite all [B]uffers' })
 
   vim.keymap.set('n', '<s-l>', ':bn<CR>', { desc = 'Move to the next Buffer' })
